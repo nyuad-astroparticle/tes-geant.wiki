@@ -1,6 +1,6 @@
 # Installing Brew
 
-For this Installation homebrew is required. See their [official webpage](https://brew.sh/) for instructions.
+Homebrew is required for this Installation. See their [official webpage](https://brew.sh/) for instructions.
 
 # Installing prerequisites
 
