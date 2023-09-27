@@ -1,1 +1,1 @@
-![Thorium run sim](https://github.com/nyuad-astroparticle/tes-geant/blob/wiki/wiki_files/Thorium_run.png)
+<img src="https://github.com/nyuad-astroparticle/tes-geant/blob/wiki/wiki_files/Thorium_run.png" width="500" alt="Thorium run sim">
