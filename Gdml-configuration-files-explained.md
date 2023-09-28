@@ -1,6 +1,6 @@
 # GDML files structure explained.
 
-The general explanation for GDML files can be found in the [manual](https://gdml.web.cern.ch/GDML/doc/GDMLmanual.pdf). On this page we provide an explanation for project specific file structures. 
+The general explanation for GDML files can be found in the [manual](https://gdml.web.cern.ch/GDML/doc/GDMLmanual.pdf). On this page we provide an explanation for project specific file structures. All of the files can be found under geometry folder of the repository.
 
 ## Geometry groups.
 
@@ -11,7 +11,7 @@ Each geometry group is given its own gdml file under a folder with the same name
 
 ### 1. TESE and TESB
 
-A note: actual TES's are not simulated at the moment and TES and TES substrate are used interchangeably both in this guide and the file names.
+A note: the actual TES's are not simulated at the moment and the TES and its substrate are used interchangeably both in this guide and the file names.
 
 Both of the Transition edge sensor's substrates are given separate files. They consist of 5 layers of material. Two Silicon Nitrides as outer layers, two Silicon Oxide middle layers and one Silicon substrate inner layer. The differ only size while layer thicknesses are the same.
 
@@ -21,7 +21,7 @@ Copper box consists of a hollow copper box with thin walls, a host plate for the
 
 ### 3. Copper plate
 
-Copper plate represents a 30mK plate that holds the copper box and helps to visually and geometrically identify the copper box's position in space. It might produce a small number of showers from particle hitting the copper plate, however, we have not tested this hypothesis. Nevertheless, it was present in the original experimental set up. 
+Copper plate represents a 30mK plate that holds the copper box and helps to visually and geometrically identify the copper box's position in space. It might produce a small number of showers from particles hitting the copper plate, however, we have not tested this hypothesis. Nevertheless, it was present in the original experimental set up. 
 
 ### 4. Cryostat
 
@@ -35,12 +35,22 @@ The cryostat file is built from an stl file included in the geometry/cryostat fo
 
 The stl file was then processed in MeshLabs to reduce the number of triangles in the tessellated solid. We used [cad-to-geant4-converter](https://github.com/tihonav/cad-to-geant4-converter/tree/master) to obtain the gdml file, which was then slightly modified to include the material directly in the volume section. 
 
-### 5. Saber
+### 5. Saber / bottom scintillators
 
-This is simply 
+They are modeling an [EJ-200 Scionix](https://scionix.nl/frame/) plastic scintillator of different sizes.
 
 
 
 # Configuration 1. Cosmic ray run or Background run.
 
-This configuration 
+This configuration is use with build1 configuration where ADD_THORIUM option in `ccmake` is disabled.
+
+It includes:
+
+* Copper box
+* 2 TES's
+* Copper plate
+* Cryostat
+* 3 Bottom plastic scintillators
+
+![Config1](https://github.com/nyuad-astroparticle/tes-geant/blob/wiki/wiki_files/Config1.png)
