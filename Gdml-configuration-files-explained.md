@@ -71,6 +71,8 @@ Thorium mantle material is set to vacuum in attempt to simulate mantle structure
 
 There is no black scotch tape in the simulation that would prevent alpha particle from hitting the saber, instead we filter out alpha particles post-run in analysis. 
 
+![Config2](https://github.com/nyuad-astroparticle/tes-geant/blob/wiki/wiki_files/Config2.png)
+
 # Configuration 3
 
 This file holds thorium and saber and currently is not supported
