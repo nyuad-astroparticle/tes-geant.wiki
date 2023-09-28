@@ -43,7 +43,7 @@ They are modeling an [EJ-200 Scionix](https://scionix.nl/frame/) plastic scintil
 
 # Configuration 1. Cosmic ray run or Background run.
 
-This configuration is used with build1 configuration where ADD_THORIUM option in `ccmake` is disabled.
+This configuration should be used with ADD_THORIUM option in `ccmake` is disabled. Then cosmic rays using Cosmic Ray Shower Library is used to generate cosmic rays.
 
 It includes:
 
@@ -54,3 +54,27 @@ It includes:
 * 3 Bottom plastic scintillators
 
 ![Config1](https://github.com/nyuad-astroparticle/tes-geant/blob/wiki/wiki_files/Config1.png)
+
+# Configuration 2. Thorium run
+
+This configuration simulates the radioactive Thorium232 decay and its effect on the TES.
+
+It includs:
+* Copper box
+* 2 TES's
+* Copper Plate
+* Cryostat
+* 1 Muon saber plastic scintillator
+* Thorium mantle
+
+Thorium mantle material is set to vacuum in attempt to simulate mantle structure which consists of soft porous fabric that is not likely to stop electrons and gamma rays in any capacity.
+
+There is no black scotch tape in the simulation that would prevent alpha particle from hitting the saber, instead we filter out alpha particles post-run in analysis. 
+
+# Configuration 3
+
+This file holds thorium and saber and currently is not supported
+
+# Configuration 4
+
+Is now redundant since in the newer version's copper box hosts the TES's by default 
