@@ -43,7 +43,7 @@ They are modeling an [EJ-200 Scionix](https://scionix.nl/frame/) plastic scintil
 
 # Configuration 1. Cosmic ray run or Background run.
 
-This configuration is use with build1 configuration where ADD_THORIUM option in `ccmake` is disabled.
+This configuration is used with build1 configuration where ADD_THORIUM option in `ccmake` is disabled.
 
 It includes:
 
