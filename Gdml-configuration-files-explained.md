@@ -53,7 +53,7 @@ It includes:
 * Cryostat
 * 3 Bottom plastic scintillators
 
-![Config1](https://github.com/nyuad-astroparticle/tes-geant/blob/wiki/wiki_files/Config1.png)
+![Config1](https://github.com/nyuad-astroparticle/tes-geant/blob/main/wiki_files/Config1.png)
 
 # Configuration 2. Thorium run
 
@@ -71,7 +71,7 @@ Thorium mantle material is set to vacuum in attempt to simulate mantle structure
 
 There is no black scotch tape in the simulation that would prevent alpha particle from hitting the saber, instead we filter out alpha particles post-run in analysis. 
 
-![Config2](https://github.com/nyuad-astroparticle/tes-geant/blob/wiki/wiki_files/Config2.png)
+![Config2](https://github.com/nyuad-astroparticle/tes-geant/blob/main/wiki_files/Config2.png)
 
 # Configuration 3
 
