@@ -63,7 +63,7 @@ XercesC_LIBRARY_RELEASE          /scratch/your_id/geant4/xerces-c-3.2.4/install/
 
 Your screen should look something like this before you configure:
 
-![Before configure](https://github.com/nyuad-astroparticle/tes-geant/blob/wiki/README_files/BeforeConfigure.png)
+![Before configure](https://github.com/nyuad-astroparticle/tes-geant/blob/main/README_files/BeforeConfigure.png)
 
 You should press ``c`` to configure. If it prompts you to exit press ``e``. Then configure untill you see ``generate`` option at the bottom of the screen. Generate by pressing ``g``. 
 
@@ -100,7 +100,7 @@ cd build;
 ccmake ..
 ```
 
-![MPI](https://github.com/nyuad-astroparticle/tes-geant/blob/wiki/README_files/MPI.png)
+![MPI](https://github.com/nyuad-astroparticle/tes-geant/blob/main/README_files/MPI.png)
 
 In your ``ccmake`` change your ``CMAKE_INSTALL_PREFIX`` to:
 
