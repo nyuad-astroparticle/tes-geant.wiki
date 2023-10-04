@@ -43,7 +43,7 @@ They are modeling an [EJ-200 Scionix](https://scionix.nl/frame/) plastic scintil
 
 # Configuration 1. Cosmic ray run or Background run.
 
-This configuration should be used with ADD_THORIUM option in `ccmake` is disabled. Then cosmic rays using Cosmic Ray Shower Library is used to generate cosmic rays.
+This configuration should be used with ADD_THORIUM option in `ccmake` disabled. Then cosmic rays using Cosmic Ray Shower Library is used to generate cosmic rays.
 
 It includes:
 
@@ -55,8 +55,9 @@ It includes:
 
 ![Config1](https://github.com/nyuad-astroparticle/tes-geant/blob/main/wiki_files/Config1.png)
 
-# Configuration 2. Thorium run
+# Configuration 2. Thorium run 
 
+Should be used with ADD_THORIUM option in `ccmake` enabled. 
 This configuration simulates the radioactive Thorium232 decay and its effect on the TES.
 
 It includs:
