@@ -60,7 +60,7 @@ It includes:
 Should be used with ADD_THORIUM option in `ccmake` enabled. 
 This configuration simulates the radioactive Thorium232 decay and its effect on the TES.
 
-It includs:
+It includes:
 * Copper box
 * 2 TES's
 * Copper Plate
