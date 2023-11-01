@@ -13,7 +13,7 @@ Each geometry group is given its own gdml file under a folder with the same name
 
 A note: the actual TES's are not simulated at the moment and the TES and its substrate are used interchangeably both in this guide and the file names.
 
-Both of the Transition edge sensor's substrates are given separate files. They consist of 5 layers of material. Two Silicon Nitrides as outer layers, two Silicon Oxide middle layers and one Silicon substrate inner layer. The differ only size while layer thicknesses are the same.
+Both of the Transition edge sensor's substrates are given separate files. They consist of 5 layers of material. Two Silicon Nitrides as outer layers, two Silicon Oxide middle layers and one Silicon substrate inner layer. The only difference is size, while layer thicknesses are the same.
 
 ### 2. Copper Box
 
