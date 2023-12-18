@@ -31,7 +31,7 @@ cd build;
 ccmake ../geant4-v11.1.2;
 ```
 
-Change install prefix to `your_geant4_dir_path/install`. Have options listed below enabled. 
+Press `c` to configure. Change install prefix to `your_geant4_dir_path/install`. Have options listed below enabled. 
 
 <img src="https://github.com/nyuad-astroparticle/tes-geant/blob/main/wiki_files/Mac_installation.png" width="500" alt="Mac ccmake installation options screen">
 
