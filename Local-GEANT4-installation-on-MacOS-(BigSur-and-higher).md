@@ -25,7 +25,7 @@ tar -xzf geant4-v11.1.2.tar.gz;
 mkdir geant4;
 cd geant4;
 mkdir build;
-mkdir install;
+mkdir geant4-install;
 mv ../geant4-v11.1.2 ./geant4-v11.1.2;
 cd build;
 ccmake ../geant4-v11.1.2;
