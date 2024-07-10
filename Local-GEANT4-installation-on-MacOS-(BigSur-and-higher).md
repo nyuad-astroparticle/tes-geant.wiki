@@ -58,3 +58,10 @@ In your bashrc (or any other rc) set an alias for GEANT4 sourcing:
 ```terminal
 echo "alias geant4='source your_geant4_folder_path/install/bin/geant4.sh'" >> ~/.bashrc
 ```
+## Debugging
+
+In case your Xcode happens to be an Xcode app under `/Applications/Xcode.app/` you might need to modify `geant4-install/lib/cmake/Geant4/Geant4PackageCache.cmake` to add EXPAT PATH on line 19. Make sure the path exists and check the MacOS sdk version.
+
+```terminal
+geant4_set_and_check_package_variable(EXPAT_LIBRARY "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Develop    er/SDKs/MacOSX14.5.sdk/usr/lib/libexpat.tbd" PATH "path to expat lib")
+```
