@@ -25,7 +25,7 @@ cd xerces-c-3.2.4;
 ./configure --enable-netaccessor-curl;
 mkdir build;
 cd build;
-ccmake --build ..
+ccmake ..
 ```
 
 Change the cmake_install_prefix to /scratch/your_id/geant4/xerces-c-3.2.4/install. Then install. 
