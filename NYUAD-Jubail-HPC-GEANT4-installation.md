@@ -19,7 +19,7 @@ From your directory:
 module load gcc cmake mpich expat;
 mkdir geant4;
 cd geant4;
-wget https://dlcdn.apache.org//xerces/c/3/sources/xerces-c-3.2.4.tar.gz;
+wget https://dlcdn.apache.org//xerces/c/3/sources/xerces-c-3.3.0.tar.gz;
 tar -xzf xerces-c-3.2.4.tar.gz;
 cd xerces-c-3.2.4;
 ./configure --enable-netaccessor-curl;
