@@ -20,15 +20,15 @@ module load gcc cmake mpich expat;
 mkdir geant4;
 cd geant4;
 wget https://dlcdn.apache.org//xerces/c/3/sources/xerces-c-3.3.0.tar.gz;
-tar -xzf xerces-c-3.2.4.tar.gz;
-cd xerces-c-3.2.4;
+tar -xzf xerces-c-3.3.0.tar.gz;
+cd xerces-c-3.3.0;
 ./configure --enable-netaccessor-curl;
 mkdir build;
 cd build;
 ccmake ..
 ```
 
-Change the cmake_install_prefix to /scratch/your_id/geant4/xerces-c-3.2.4/install. Then install. 
+Change the cmake_install_prefix to /scratch/your_id/geant4/xerces-c-3.3.0/install. Then install. 
 
 ```terminal
 make install
@@ -57,8 +57,8 @@ Enable the gdml option, change the install prefix to /scratch/your_id/geant4/ins
 Set the following to these:
 
 ```terminal
-XercesC_INCLUDE_DIR              /scratch/your_id/geant4/xerces-c-3.2.4/install/include
-XercesC_LIBRARY_RELEASE          /scratch/your_id/geant4/xerces-c-3.2.4/install/lib64/libxerces-c.so
+XercesC_INCLUDE_DIR              /scratch/your_id/geant4/xerces-c-3.3.0/install/include
+XercesC_LIBRARY_RELEASE          /scratch/your_id/geant4/xerces-c-3.3.0/install/lib64/libxerces-c.so
 ```
 
 Your screen should look something like this before you configure:
