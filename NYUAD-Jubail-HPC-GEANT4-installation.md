@@ -90,7 +90,7 @@ source /scratch/your_id/geant4/install/bin/geant4.sh
 
 # Installing GEANT4 MPI (Message Passing Interaface)
 
-Iff you have followed the guide you should do the following in order to insall MPI for GEANT4 to use multiprocessing on the HPC
+Iff you have followed the guide you should do the following in order to insall MPI for GEANT4 to use multiprocessing on the HPC. You might need to input Xerces-c pathways again. 
 ```terminal
 cd /scratch/your_ID/geant4;
 mkdir g4mpi;
