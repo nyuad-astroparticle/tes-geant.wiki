@@ -38,8 +38,8 @@ make install
 
 ```terminal
 cd /scratch/your_id/;
-wget https://gitlab.cern.ch/geant4/geant4/-/archive/v11.1.2/geant4-v11.1.2.tar.gz;
-tar -xzf geant4-v11.1.2.tar.gz;
+wget https://gitlab.cern.ch/geant4/geant4/-/archive/v11.3.2/geant4-v11.3.2.tar.gz;
+tar -xzf geant4-v11.3.2.tar.gz;
 ```
 
 # Installing GEANT4
@@ -48,9 +48,9 @@ tar -xzf geant4-v11.1.2.tar.gz;
 cd geant4;
 mkdir build;
 mkdir install;
-mv ../geant4-v11.1.2 ./geant4-v11.1.2;
+mv ../geant4-v11.3.2 ./geant4-v11.3.2;
 cd build;
-ccmake ../geant4-v11.1.2;
+ccmake ../geant4-v11.3.2;
 ```
 
 Enable the gdml option, change the install prefix to /scratch/your_id/geant4/install. Toggle advance mode.
@@ -110,7 +110,7 @@ In your ``ccmake`` change your ``CMAKE_INSTALL_PREFIX`` to:
 
 After this set your MPI variable:
 ```terminal
-echo "export G4MPI_DIR=/scratch/your_ID/geant4/g4mpi/lib64/G4mpi-11.1.2" >> /home/your_ID/.bashrc;
+echo "export G4MPI_DIR=/scratch/your_ID/geant4/g4mpi/lib64/G4mpi-11.3.2" >> /home/your_ID/.bashrc;
 source /home/your_ID/.bashrc;
 ```
 
